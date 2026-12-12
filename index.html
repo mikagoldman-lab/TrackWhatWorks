@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Issue & Effort Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="app">
+
+    <header class="app-header">
+      <h1>My Tracker</h1>
+      <p>Track your issues and the efforts you make.</p>
+    </header>
+
+    <section id="records" aria-live="polite">
+      <div id="empty-state">
+        <p>Nothing logged yet.</p>
+        <p>Your issues and efforts will appear here.</p>
+      </div>
+    </section>
+
+    <section class="actions">
+      <button id="main-button">+ Log issue</button>
+      <button id="solve-button" hidden>Mark as solved</button>
+    </section>
+
+  </main>
+
+  <!-- Popup -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-content" role="dialog" aria-modal="true">
+
+      <button id="close-modal" aria-label="Close popup">×</button>
+
+      <p id="modal-step">NEW ENTRY</p>
+      <h2 id="modal-title">Choose an issue</h2>
+      <p id="modal-description">What would you like to log?</p>
+
+      <div id="modal-options"></div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
